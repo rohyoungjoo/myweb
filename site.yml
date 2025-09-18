@@ -1,0 +1,5 @@
+- name: Configure web servers (Apache + Tomcat)
+  hosts: webservers
+  become: true
+  roles:
+    - myweb
